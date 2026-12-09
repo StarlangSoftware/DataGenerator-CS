@@ -4,12 +4,15 @@
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <PackageId>NlpToolkit-DataGenerator</PackageId>
         <PackageVersion>1.0.5</PackageVersion>
-        <TargetFramework>net8.0</TargetFramework>
+        <TargetFramework>net11.0</TargetFramework>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="NlpToolkit-AnnotatedTree" Version="1.0.10" />
-      <PackageReference Include="NlpToolkit-Classification" Version="1.0.8" />
+      <None Include="..\README.md" Pack="true" PackagePath="\" />
+      <PackageReference Include="NlpToolkit-AnnotatedTree" Version="1.0.11" />
+      <PackageReference Include="NlpToolkit-Classification" Version="1.0.9" />
     </ItemGroup>
 
 </Project>
